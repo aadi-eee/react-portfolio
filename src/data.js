@@ -1,0 +1,92 @@
+export const projects = [
+  {
+    id: 2,
+    title: 'Student directory',
+    description: 'A StudentProfileCard with five props, used for three students.',
+    tech: ['React', 'CSS'],
+    github: 'https://github.com/aadi-eee/week11-hw2',
+    demo: 'https://aadi-eee.github.io/week11-hw2/',
+  },
+  {
+    id: 3,
+    title: 'Course catalog',
+    description: 'CourseCard components with a required badge, rendered from an array.',
+    tech: ['React', 'CSS'],
+    github: 'https://github.com/aadi-eee/course-catalog',
+    demo: 'https://aadi-eee.github.io/course-catalog/',
+  },
+  {
+    id: 4,
+    title: 'Class practice',
+    description: 'Eight React exercises on components, props and rendering.',
+    tech: ['React', 'JavaScript'],
+    github: 'https://github.com/aadi-eee/class-practice',
+    demo: 'https://aadi-eee.github.io/class-practice/week11hmwrk.html',
+  },
+  {
+    id: 23,
+    title: 'Student profile editor',
+    description: 'A controlled React form with validation, a live bio counter, photo preview, skill tags and a profile preview card.',
+    tech: ['React', 'CSS', 'JavaScript'],
+    github: 'https://github.com/aadi-eee/react-forms',
+    demo: 'https://aadi-eee.github.io/react-forms/#/profile',
+    newest: true,
+  },
+  {
+    id: 24,
+    title: 'Course feedback form',
+    description: 'A feedback form with a 5-star rating, topic chips, a live comment counter and a thank-you card.',
+    tech: ['React', 'CSS', 'JavaScript'],
+    github: 'https://github.com/aadi-eee/react-forms',
+    demo: 'https://aadi-eee.github.io/react-forms/#/challenge',
+    newest: true,
+  },
+  {
+    id: 6,
+    title: 'Open Library book search',
+    description: 'Searches the Open Library catalogue by title, author or topic using the Fetch API.',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+    github: 'https://github.com/aadi-eee/webprogramming',
+    demo: 'https://aadi-eee.github.io/webprogramming/week7/books.html',
+  },
+  {
+    id: 7,
+    title: 'Pokémon search',
+    description: 'Look up any Pokémon by name or number using the PokéAPI and the Fetch API.',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+    github: 'https://github.com/aadi-eee/webprogramming',
+    demo: 'https://aadi-eee.github.io/webprogramming/week6/pokemon%20(3).html',
+  },
+  {
+    id: 20,
+    title: 'Task Tracker',
+    description: 'A to-do list with add, complete, delete and filter by status, saved in the browser.',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+    github: 'https://github.com/aadi-eee/task-tracker',
+    demo: 'https://aadi-eee.github.io/task-tracker/',
+  },
+  {
+    id: 21,
+    title: 'Random joke fetcher',
+    description: 'Fetches a new random joke from an API on each click, with a favourites list.',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+    github: 'https://github.com/aadi-eee/webprogramming',
+    demo: 'https://aadi-eee.github.io/webprogramming/week6/week6.html',
+  },
+  {
+    id: 22,
+    title: 'Weather Dashboard',
+    description: 'Shows current weather and a 5-day forecast for any city.',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+    github: 'https://github.com/aadi-eee/webprogramming',
+    demo: 'https://aadi-eee.github.io/webprogramming/week6/weather%20(3).html',
+  },
+];
+
+export const skills = ['Python', 'Java', 'HTML', 'CSS', 'JavaScript', 'React', 'Git & GitHub'];
+
+export const contact = {
+  email: 'aaditi5000@gmail.com',
+  github: 'https://github.com/aadi-eee',
+  instagram: 'https://www.instagram.com/dittoditi/',
+};
