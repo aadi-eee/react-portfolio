@@ -32,7 +32,7 @@ export default function Layout() {
   return (
     <>
       <header className="nav">
-        <Link to="/" className="brand"><span className="brand-mark" aria-hidden="true">A</span><span>Aaditi</span></Link>
+        <Link to="/" className="brand"><span className="brand-mark" aria-hidden="true">A</span><span className="brand-name">Aaditi</span></Link>
         <nav aria-label="Main navigation">
           {links.map((l) => (
             <NavLink key={l.to} to={l.to} end={l.to === '/'}
