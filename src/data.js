@@ -1,5 +1,23 @@
 export const projects = [
   {
+    id: 25,
+    title: 'Node.js HTTP server',
+    description: 'A Node.js server with HTTP routes, dotenv-based PORT configuration, a JSON file endpoint, and 404 handling.',
+    tech: ['Node.js', 'JavaScript'],
+    github: 'https://github.com/aadi-eee/week15',
+    demo: 'https://aadi-eee.github.io/week15/node-server-lab.html',
+    newest: true,
+  },
+  {
+    id: 26,
+    title: 'Student grade calculator CLI',
+    description: 'A Node.js command-line project that reads student scores from JSON, calculates averages and letter grades, and writes the results.',
+    tech: ['Node.js', 'JavaScript'],
+    github: 'https://github.com/aadi-eee/week15',
+    demo: 'https://aadi-eee.github.io/week15/grade-calculator.html',
+    newest: true,
+  },
+  {
     id: 2,
     title: 'Student directory',
     description: 'A StudentProfileCard with five props, used for three students.',
@@ -83,7 +101,7 @@ export const projects = [
   },
 ];
 
-export const skills = ['Python', 'Java', 'HTML', 'CSS', 'JavaScript', 'React', 'Git & GitHub'];
+export const skills = ['Python', 'Java', 'HTML', 'CSS', 'JavaScript', 'React', 'Node.js', 'Git & GitHub'];
 
 export const contact = {
   email: 'aaditi5000@gmail.com',

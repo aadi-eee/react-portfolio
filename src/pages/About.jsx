@@ -18,17 +18,17 @@ export default function About() {
         <div className="about-main">
           <div className="about-bio">
             <p>
-              Hi, I’m Aaditi, a computer science student who started college in
-              2025. I’m building my skills one project at a time, exploring how
-              HTML, CSS, and JavaScript come together to make interactive
-              websites, while learning React, Python, and Java along the way.
-              This portfolio is a little snapshot of what I’ve made so far and
-              what I’m excited to keep learning.
+              Hi, I’m Aaditi, a second-semester Computer Science student at
+              Gachon University. I’m developing a foundation in web development
+              and programming through coursework and hands-on projects. I’ve
+              been working with HTML, CSS, JavaScript, React, Python, and Java,
+              and I’m continuing to grow those skills by making things, testing
+              ideas, and learning from each project.
             </p>
           </div>
           <div className="about-contactline">
-            <span>✿ Computer science student</span>
-            <span>✿ Learning one step at a time</span>
+            <span>✿ Computer Science at Gachon University</span>
+            <span>✿ Second-semester student</span>
           </div>
           <hr className="about-rule" />
           <h2>My skills, so far</h2>

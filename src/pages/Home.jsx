@@ -86,8 +86,8 @@ export default function Home() {
           <span className={`typewriter-caret${typedTagline === taglineText ? ' done' : ''}`} aria-hidden="true" />
         </p>
         <p>
-          I’m a computer science student who is just getting started. Come in and
-          look around.
+          I’m Aaditi, a second-semester Computer Science student at Gachon
+          University, learning to turn ideas into friendly, interactive websites.
         </p>
         <div className="row">
           <div className="home-project-links">
